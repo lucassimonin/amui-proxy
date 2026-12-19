@@ -56,12 +56,6 @@ www.{$AMUI_DOMAIN} {
 	redir https://{$AMUI_DOMAIN}{uri} permanent
 }
 
-# Ancien domaine d'amuï (amuï.com) : 301 vers le nouveau, pour ne pas casser
-# les liens existants. Doit rester différent de AMUI_DOMAIN.
-{$AMUI_LEGACY_DOMAIN}, www.{$AMUI_LEGACY_DOMAIN} {
-	redir https://{$AMUI_DOMAIN}{uri} permanent
-}
-
 www.{$CHEZMARCEL_DOMAIN} {
 	redir https://{$CHEZMARCEL_DOMAIN}{uri} permanent
 }
