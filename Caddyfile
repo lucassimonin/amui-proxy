@@ -50,7 +50,7 @@ app.{$OPLAA_DOMAIN} {
 	reverse_proxy nogui-app:80
 }
 
-# Chope : web app statique (conteneur Caddy, port interne 80). Domaine : CHOPE_DOMAIN (chope.amui.fr, puis chopeapp.fr).
+# Chope : web app statique (conteneur Caddy, port interne 80). Domaine : CHOPE_DOMAIN (chope.nomad-cowork.fr en attendant le domaine définitif).
 {$CHOPE_DOMAIN} {
 	encode zstd gzip
 	reverse_proxy chope-app:80
