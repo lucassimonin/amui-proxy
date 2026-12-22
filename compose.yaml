@@ -26,6 +26,7 @@ services:
       RESTOSTOCK_DOMAIN: ${RESTOSTOCK_DOMAIN:?domaine restostock requis}
       WAZAZOO_DOMAIN: ${WAZAZOO_DOMAIN:?domaine wazazoo requis}
       NOGUI_DOMAIN: ${NOGUI_DOMAIN:?domaine nogui requis}
+      CHOPE_DOMAIN: ${CHOPE_DOMAIN:?domaine chope requis}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data       # certificats TLS (persistants)

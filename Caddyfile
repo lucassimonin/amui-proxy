@@ -50,6 +50,12 @@ app.{$OPLAA_DOMAIN} {
 	reverse_proxy nogui-app:80
 }
 
+# Chope : web app statique (conteneur Caddy, port interne 80). Domaine : CHOPE_DOMAIN (chope.amui.fr, puis chopeapp.fr).
+{$CHOPE_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy chope-app:80
+}
+
 # Redirections www → non-www (301) : évite le contenu dupliqué (SEO).
 # Nécessite un enregistrement DNS « www » pointant sur le serveur.
 www.{$AMUI_DOMAIN} {
@@ -78,4 +84,8 @@ www.{$RESTOSTOCK_DOMAIN} {
 
 www.{$NOGUI_DOMAIN} {
 	redir https://{$NOGUI_DOMAIN}{uri} permanent
+}
+
+www.{$CHOPE_DOMAIN} {
+	redir https://{$CHOPE_DOMAIN}{uri} permanent
 }
